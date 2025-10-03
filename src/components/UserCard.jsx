@@ -8,12 +8,12 @@ export default function UserCard({ user }) {
                 <p className="text-gray-300 text-sm">{user.email}</p>
             </div>
          <p className="text-gray-400 text-sm mb-4">
-            Company: <span className="text-gray-200">{user.company.name}</span>
+            Company: <span className="text-gray-200">{user.company?.name}</span>   
          </p>
          <Link 
          to={`/users/${user.id}`} 
          className="inline-block ronded-lg bg-indigo-600 px-3 py-2 text-sm font-medium text-white hover:bg-indigo-500">
-            
+
             View Details
          </Link> 
         </div>

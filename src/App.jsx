@@ -1,6 +1,8 @@
 import { Routes, Route } from 'react-router-dom';
 import Navbar from './components/Navbar';
 import UsersPage from './pages/UsersPage';
+import UserDetailsPage from './pages/UserDetailsPage';
+import AddUserPage from './pages/AddUserPage';
 
 
 export default function App() {
@@ -9,6 +11,8 @@ export default function App() {
     <Navbar />
     <Routes>
       <Route path='/' element={<UsersPage />} />
+      <Route path="/users/:id" element={<UserDetailsPage />} />
+      <Route path="/add" element={<AddUserPage />} />
     </Routes>
     </div>
   );
